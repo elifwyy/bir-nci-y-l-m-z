@@ -1,0 +1,751 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>İyi ki Biz</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0d0c0c;
+    color: #eee8df;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.8;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.88)),
+        url("1.jpg") center/cover no-repeat;
+}
+
+.hero-inner {
+    max-width: 800px;
+}
+
+.ust-yazi {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #aaa29a;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 10vw, 88px);
+    font-weight: normal;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #c5beb7;
+}
+
+.asagi {
+    position: absolute;
+    bottom: 25px;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #777;
+}
+
+section {
+    max-width: 850px;
+    margin: auto;
+    padding: 100px 25px;
+}
+
+.kucuk-baslik {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #716c67;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: clamp(32px, 6vw, 46px);
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 35px;
+}
+
+.metin {
+    color: #bdb6af;
+    font-size: 17px;
+}
+
+.metin strong {
+    color: #fff;
+}
+
+.alinti {
+    min-height: 60vh;
+    background: #151313;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 25px;
+}
+
+.alinti div {
+    max-width: 750px;
+}
+
+.alinti p {
+    font-size: clamp(25px, 5vw, 37px);
+    line-height: 1.5;
+}
+
+.alinti span {
+    display: block;
+    margin-top: 25px;
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.fotograflar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.fotograflar img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    filter: brightness(.82);
+    transition: .4s;
+}
+
+.fotograflar img:hover {
+    filter: brightness(1);
+    transform: scale(1.01);
+}
+
+.kartlar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.kart {
+    background: #151313;
+    border: 1px solid #292625;
+    padding: 30px;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+}
+
+.kart p {
+    color: #c1bab3;
+}
+
+.mesafe {
+    background: #111010;
+}
+
+.mesafe-cerceve {
+    border-left: 1px solid #57514d;
+    padding-left: 28px;
+}
+
+.butun-mektup {
+    text-align: center;
+}
+
+button {
+    margin-top: 30px;
+    padding: 14px 32px;
+    border: 1px solid #666;
+    border-radius: 30px;
+    background: transparent;
+    color: #eee8df;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #eee8df;
+    color: #111;
+}
+
+.gizli {
+    display: none;
+    max-width: 700px;
+    margin: 45px auto 0;
+    text-align: left;
+    color: #bdb6af;
+    font-size: 17px;
+}
+
+.son {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.9)),
+        url("4.jpg") center/cover no-repeat;
+}
+
+.son h2 {
+    font-size: clamp(38px, 8vw, 60px);
+}
+
+.son p {
+    color: #aaa29a;
+}
+
+@media (max-width: 650px) {
+
+    section {
+        padding: 75px 20px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .fotograflar,
+    .kartlar {
+        grid-template-columns: 1fr;
+    }
+
+    .fotograflar img {
+        height: 390px;
+    }
+
+    .metin,
+    .gizli {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!--
+BURASI GİRİŞ.
+"1.jpg" yerine istediğin giriş fotoğrafını koyabilirsin.
+-->
+
+<div class="hero">
+
+    <div class="hero-inner">
+
+        <div class="ust-yazi">
+            Birlikte geçirdiğimiz bir yıl
+        </div>
+
+        <h1>İyi ki biz.</h1>
+
+        <p>
+            Bir yılın içine sığan bütün güzel anılarımız için...
+        </p>
+
+    </div>
+
+    <div class="asagi">
+        AŞAĞI KAYDIR
+    </div>
+
+</div>
+
+
+<!-- ANA MEKTUP -->
+
+<section>
+
+    <div class="kucuk-baslik">
+        Sana
+    </div>
+
+    <h2>
+        Nereden başlayacağımı bilmiyorum.
+    </h2>
+
+    <div class="metin">
+
+        <p>
+            Bir yıl olmuş. Bunu yazarken bile biraz garip hissediyorum.
+            Çünkü bir yandan zaman çok hızlı geçmiş gibi geliyor,
+            bir yandan da sanki seni çok daha uzun zamandır tanıyormuşum gibi.
+        </p>
+
+        <br>
+
+        <p>
+            İlk başlarda bugün geldiğimiz yeri tahmin edebilir miydim bilmiyorum.
+            Ama zaman geçtikçe seni hayatımın içinde daha fazla görmeye başladım.
+            Gün içinde sana anlatmak istediğim şeyler oldu,
+            bir şey olduğunda ilk sana yazmak istedim,
+            bazen hiçbir sebep yokken seni düşündüm.
+        </p>
+
+        <br>
+
+        <p>
+            Sonra fark ettim ki sen artık sadece konuştuğum biri değilsin.
+            <strong>Sen benim hayatımın gerçekten bir parçasısın.</strong>
+        </p>
+
+        <br>
+
+        <p>
+            Seni seviyorum demek kolay.
+            Ama seni neden sevdiğimi anlatmaya çalışınca kelimeler biraz yetersiz kalıyor.
+            Çünkü tek bir sebebi yok.
+        </p>
+
+        <br>
+
+        <p>
+            Bazen konuşma şeklini seviyorum.
+            Bazen küçücük bir şeye verdiğin tepkiyi.
+            Bazen tatlılığını.
+            Bazen hiç beklemediğim anda kendi sözünü söylemeni.
+            Bazen de sadece orada olmanı.
+        </p>
+
+        <br>
+
+        <p>
+            Ve sanırım seni en çok, bütün bunların arasında
+            kendin olduğun için seviyorum.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ALINTI -->
+
+<div class="alinti">
+
+    <div>
+
+        <p>
+            “Aramızda ne kadar yol olursa olsun,
+            seni kendime uzak hissetmedim.”
+        </p>
+
+        <span>
+            BİZİM HİKÂYEMİZ
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- UZAK MESAFE -->
+
+<section class="mesafe">
+
+    <div class="kucuk-baslik">
+        Aramızdaki mesafe
+    </div>
+
+    <h2>
+        Keşke bazen yollar biraz daha kısa olsaydı.
+    </h2>
+
+    <div class="mesafe-cerceve">
+
+        <div class="metin">
+
+            <p>
+                Uzak mesafe yaşamanın kolay olduğunu söylemeyeceğim.
+                Çünkü değil.
+            </p>
+
+            <br>
+
+            <p>
+                Bazen sana sarılmak istediğimde bunu yapamamak,
+                kötü bir gün geçirdiğinde yanında olamamak,
+                birlikte yapmak istediğimiz şeyleri sadece konuşarak hayal etmek
+                gerçekten zor.
+            </p>
+
+            <br>
+
+            <p>
+                Bazen keşke şu an yanında olabilsem diyorum.
+                Yanına gelip hiçbir şey söylemeden sadece otursam bile yeter.
+            </p>
+
+            <br>
+
+            <p>
+                Ama bütün bunlara rağmen sana hiç uzak hissetmiyorum.
+                Çünkü günümün içinde varsın.
+                Düşüncelerimin içinde varsın.
+                Planlarımın içinde varsın.
+            </p>
+
+            <br>
+
+            <p>
+                Bir şarkı duyuyorum seni hatırlıyorum.
+                Bir şey görüyorum sana göndermek istiyorum.
+                Güzel bir şey oluyor seninle paylaşmak istiyorum.
+            </p>
+
+            <br>
+
+            <p>
+                Belki şu an aramızda kilometreler var.
+                Ama ben bir gün bu kilometrelerin sadece geçmişimizde kalacağına inanıyorum.
+            </p>
+
+            <br>
+
+            <p>
+                <strong>
+                    Bir gün bütün bu beklemelerin karşılığında
+                    gerçekten yan yana olacağız.
+                </strong>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOTOĞRAFLAR -->
+
+<section>
+
+    <div class="kucuk-baslik">
+        Bizden
+    </div>
+
+    <h2>
+        Şimdilik fotoğraflar,
+        bir gün gerçek anılar.
+    </h2>
+
+    <!--
+    FOTOĞRAFLARI DEĞİŞTİRMEK İÇİN:
+    2.jpg, 3.jpg, 5.jpg ve 6.jpg isimlerini
+    kendi fotoğraf dosyalarının isimleriyle değiştir.
+    -->
+
+    <div class="fotograflar">
+
+        <img src="2.jpg" alt="Biz">
+        <img src="3.jpg" alt="Biz">
+        <img src="5.jpg" alt="Biz">
+        <img src="6.jpg" alt="Biz">
+
+    </div>
+
+</section>
+
+
+<!-- HATALAR -->
+
+<section>
+
+    <div class="kucuk-baslik">
+        Sana karşı dürüst olmak istiyorum
+    </div>
+
+    <h2>
+        Her şey her zaman kolay değildi.
+    </h2>
+
+    <div class="metin">
+
+        <p>
+            Sana karşı dürüst olmak istediğim bir şey var.
+        </p>
+
+        <br>
+
+        <p>
+            Bir ara seni kaybetme korkusuna fazla kapıldım.
+            Kafamda bazı şeyleri büyüttüm.
+            Korktuğum için yanlış davrandığım ve seni istemeden kırdığım zamanlar oldu.
+        </p>
+
+        <br>
+
+        <p>
+            Bunu düşündükçe keşke bazı şeyleri farklı yapsaydım diyorum.
+            Çünkü seni kaybetmekten korkarken,
+            fark etmeden seni üzmek istemezdim.
+        </p>
+
+        <br>
+
+        <p>
+            Bunun bir bahanesi yok.
+            Sadece o zaman ne kadar korktuğumu ve seni ne kadar önemsediğimi
+            doğru şekilde anlatamadım.
+        </p>
+
+        <br>
+
+        <p>
+            Ama en çok şuna seviniyorum:
+            Biz o noktada birbirimizden vazgeçmedik.
+        </p>
+
+        <br>
+
+        <p>
+            Konuştuk.
+            Birbirimizi dinledik.
+            Anlamaya çalıştık.
+            Ve sonunda bunu birlikte aştık.
+        </p>
+
+        <br>
+
+        <p>
+            Belki yaşadığımız şey bize her şeyin mükemmel olmak zorunda olmadığını gösterdi.
+            Bazen önemli olan hiç kırılmamak değil,
+            kırıldığında birbirini onarmaya çalışmak.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>
+                Ben de kendi hatalarımdan bir şeyler öğrendim.
+                Ve seni daha iyi anlamayı öğrenmek istiyorum.
+            </strong>
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- KÜÇÜK MESAJLAR -->
+
+<section>
+
+    <div class="kucuk-baslik">
+        Sana söylemek istediklerim
+    </div>
+
+    <h2>
+        Bazen tek bir cümle yetiyor.
+    </h2>
+
+    <div class="kartlar">
+
+        <div class="kart">
+            <p>
+                Seni özlediğim her an, seni hayatımda ne kadar çok istediğimi anlıyorum.
+            </p>
+        </div>
+
+        <div class="kart">
+            <p>
+                Bazen sadece sesini duymak bile kötü geçen bir günümü güzelleştirebiliyor.
+            </p>
+        </div>
+
+        <div class="kart">
+            <p>
+                Seninle konuşmak için her zaman büyük bir sebebe ihtiyacım yok.
+                Sadece sen olman yetiyor.
+            </p>
+        </div>
+
+        <div class="kart">
+            <p>
+                Bunca şeyin sonunda hâlâ “biz” diyebiliyor olmak benim için çok değerli.
+            </p>
+        </div>
+
+        <div class="kart">
+            <p>
+                Bir gün bu uzaklığın biteceğini ve bütün bu bekleyişin güzel bir anıya dönüşeceğini umuyorum.
+            </p>
+        </div>
+
+        <div class="kart">
+            <p>
+                Seni kusursuz olduğun için değil, sen olduğun için seviyorum.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SON MEKTUP -->
+
+<section class="butun-mektup">
+
+    <div class="kucuk-baslik">
+        Son bir şey
+    </div>
+
+    <h2>
+        Buraya kadar geldiysen bunu da oku.
+    </h2>
+
+    <p class="metin">
+        Sana söylemek istediğim ama bazen söylemeye çekindiğim
+        birkaç şey daha var.
+    </p>
+
+    <button onclick="ac()">
+        Aç ♡
+    </button>
+
+    <div id="mektup" class="gizli">
+
+        <p>
+            Bazen geleceği düşündüğümde aklıma sen geliyorsun.
+        </p>
+
+        <br>
+
+        <p>
+            Bir gün aramızda kilometreler olmadan,
+            gerçekten yan yana olduğumuz bir hayatı görmek istiyorum.
+        </p>
+
+        <br>
+
+        <p>
+            Birlikte yürümek istiyorum.
+            Birlikte fotoğraf çekilmek istiyorum.
+            Aynı yerde oturup saçma şeylere gülmek istiyorum.
+            O anı telefondan değil, gerçekten yaşamak istiyorum.
+        </p>
+
+        <br>
+
+        <p>
+            Ve o gün geldiğinde bugünleri hatırlamak istiyorum.
+            Şu an birbirimizden uzakta olduğumuz halde
+            birbirimizi seçmeye devam ettiğimiz günleri.
+        </p>
+
+        <br>
+
+        <p>
+            Bir yıl önce başlayan şeyin bugün hâlâ devam ediyor olması
+            beni gerçekten mutlu ediyor.
+        </p>
+
+        <br>
+
+        <p>
+            Umarım bununla sınırlı kalmaz.
+            Daha çok ayımız,
+            daha çok yılımız,
+            daha çok fotoğrafımız,
+            daha çok anımız olur.
+        </p>
+
+        <br>
+
+        <p>
+            Ve bir gün dönüp baktığımızda
+            bütün bu yazdıklarımın sadece başlangıç olduğunu görürüz.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>
+                İyi ki hayatıma girdin.
+                İyi ki seni tanıdım.
+                İyi ki seni seçtim.
+                İyi ki biz olduk.
+            </strong>
+        </p>
+
+        <br>
+
+        <p>
+            Birinci yılımız kutlu olsun sevgilim.
+        </p>
+
+        <br>
+
+        <p>
+            Seni gerçekten çok seviyorum.
+            ♡
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- KAPANIŞ -->
+
+<div class="son">
+
+    <div>
+
+        <h2>
+            İyi ki biz.
+        </h2>
+
+        <p>
+            Bir yıl bitti.
+            Hikâyemiz bitmedi.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function ac() {
+    document.getElementById("mektup").style.display = "block";
+}
+
+</script>
+
+</body>
+</html>
+```
+  
